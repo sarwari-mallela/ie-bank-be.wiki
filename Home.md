@@ -5,18 +5,20 @@ Software Requirements Specification Document
 IE Bank is a user-friendly banking application designed to simplify the account creation and management process, catering to a global audience.
 ### Features and Capabilities:
 #### Easy Account Setup: 
-Users can swiftly create bank accounts by providing their name and selecting their preferred currency (euros or dollars).
-#### Currency Flexibility: 
+Users can swiftly create bank accounts by providing their name and selecting their preferred currency (euros or dollars) and country.
+#### Currency and Country Flexibility: 
 IE Bank offers currency choice to accommodate users from different regions.
 #### Account Deletion: 
 Users have the option to easily delete their accounts, enhancing transparency and user control.
+#### Account Editing:
+Users can easily edit the name of the account at any point in time. 
 ### Objectives:
 #### Accessibility: 
 Make banking services accessible to a wide demographic, including newcomers to banking.
 #### Efficiency: 
 Streamline account creation for a hassle-free experience.
 #### Choice: 
-Allow users to select their primary currency.
+Allow users to select their preferred currency and country.
 #### Transparency: 
 Enable account deletion for user empowerment.
 
@@ -40,38 +42,39 @@ Deployment Procedures: Outline the procedures for deploying the software from on
 
 ## Functional Requirements 
 ### User Account Creation: 
-The system must allow users to create accounts by providing their name and selecting their preferred currency (euros or dollars).
+The system must allow users to create accounts by providing their name, selecting their preferred currency (euros or dollars) and country.
 ### Currency Selection: 
 Users should have the option to choose between euros and dollars as their primary currency during the account creation process.
+### Country Selection:
+Users should be able to choose the country that they're from. 
 ### Account Deletion: 
 The software must enable users to easily delete their accounts, ensuring a user-friendly process.
-### Account Balance Management: (CHECK)
-Ensure real-time account balance updates and accurate tracking of account balances.
-### Error Handling: (CHECK)
-Provide effective error handling and reporting mechanisms to maintain a seamless user experience and resolve issues promptly.
-
 
 ## Interface Requirements
 ### User-Friendly Account Creation: 
-Intuitive interface for quick and hassle-free account setup, including name input and currency selection (euros or dollars).
+Intuitive interface for quick and hassle-free account setup, including name input, currency selection (euros or dollars) and country input.
+### Editing the Account:
+Users should, at any point be able to edit the name of the account.
 ### Account Deletion: 
 A straightforward interface for users to easily delete their accounts when needed.
-### Currency Selection: 
-A user-friendly currency selection interface to accommodate global preferences.
 ### Cross-Platform Compatibility: 
-Ensure IE Bank is accessible and functions seamlessly on various devices and platforms, including web and mobile.
-### Clear Error Handling: (Have to check if we do have warnings/prompts)
-User-friendly error messages and prompts to guide users effectively in case of issues or errors.
+Ensure IE Bank is accessible and functions seamlessly on various devices and platforms.
 
 ## Non-functional Requirements
      a. Systemic maintenance and support - describe maintenance and support requirements.
 
 ## Software Modelling
-     a. Use Case and Sequential Model
-     b. Class Model
-     c. Database Modelling
+a. Use Case and Sequential Model
+b. Class Model
+The software system employs an Object-Relational Mapping (ORM) approach, utilizing the SQLAlchemy library in Python. One of the key entities within the system is the 'Account' class. The 'Account' class is central to the system's functionality, representing user accounts and financial data. It includes attributes such as 'name,' 'account_number,' 'balance,' 'currency,' 'country,' 'status,' and 'created_at.' These attributes are crucial for managing and tracking user account information within the application.
+c. Database Modelling
 ## Software Quality Assurance(SQA) requirements
-     a. Test plan
+a. Test plan
+### Testing:
+The unit tests for the IE Bank application focus on testing individual components or functions in isolation. They verify the correctness of specific code units, helping to catch bugs early and ensure code quality.
+
+The functional tests for the IE Bank application ensure its proper functionality and adherence to requirements. These tests cover a range of scenarios, including account creation, retrieval, and updating, as well as handling non-existent accounts and incorrect routes. They are executed automatically to maintain the application's reliability and performance.
+     
 
 
 
