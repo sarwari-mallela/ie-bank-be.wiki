@@ -32,10 +32,9 @@ Enable account deletion for user empowerment.
 IE Bank caters to a diverse set of stakeholders, primarily focusing on users, administrators, and regulatory authorities to ensure a seamless and compliant banking experience. IE Bank enables quick account creation, currency choice (euros or dollars), and easy account deletion, providing users with a seamless and flexible banking experience.
 Stakeholders in the IE Bank project include users seeking efficient banking services, administrators responsible for system maintenance, regulatory authorities overseeing compliance, and developers dedicated to software development and maintenance.
 
+b. System Architecture Design - ?
 
-     b. System Architecture Design - ?
-
-     c. Release Strategy and Environments Design
+c. Release Strategy and Environments Design
 Releasing Strategy : version control
 Environments : Detail the environments that will be used for development, testing, and production.
 Deployment Procedures: Outline the procedures for deploying the software from one environment to another. Describe any automation or tools that will be used in the deployment process.
@@ -61,7 +60,7 @@ A straightforward interface for users to easily delete their accounts when neede
 Ensure IE Bank is accessible and functions seamlessly on various devices and platforms.
 
 ## Non-functional Requirements
-     a. Systemic maintenance and support - describe maintenance and support requirements.
+a. Systemic maintenance and support - describe maintenance and support requirements.
 
 ## Software Modelling
 a. Use Case and Sequential Model
