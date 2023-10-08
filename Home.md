@@ -68,7 +68,6 @@ b. Class Model
 The software system employs an Object-Relational Mapping (ORM) approach, utilizing the SQLAlchemy library in Python. One of the key entities within the system is the 'Account' class. The 'Account' class is central to the system's functionality, representing user accounts and financial data. It includes attributes such as 'name,' 'account_number,' 'balance,' 'currency,' 'country,' 'status,' and 'created_at.' These attributes are crucial for managing and tracking user account information within the application.
 c. Database Modelling
 ## Software Quality Assurance(SQA) requirements
-a. Test plan
 ### Testing:
 The unit tests for the IE Bank application focus on testing individual components or functions in isolation. They verify the correctness of specific code units, helping to catch bugs early and ensure code quality.
 
