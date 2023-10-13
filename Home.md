@@ -29,7 +29,7 @@ Enable account deletion for user empowerment.
 ### System - 
 [Constraints and Assumptions: assumptions about the technology stack.(instead of actual user acceptance test, we're going to be using smthg else.)]
 
-IE Bank caters to a diverse set of stakeholders, primarily focusing on users, administrators, and regulatory authorities to ensure a seamless and compliant banking experience. IE Bank enables quick account creation, currency choice (euros or dollars), and easy account deletion, providing users with a seamless and flexible banking experience.
+IE Bank caters to a diverse set of users to ensure a seamless and compliant banking experience. IE Bank enables quick account creation, currency choice (euros or dollars), and easy account deletion, providing users with a seamless and flexible banking experience.
 Stakeholders in the IE Bank project include users seeking efficient banking services, administrators responsible for system maintenance, regulatory authorities overseeing compliance, and developers dedicated to software development and maintenance.
 
 b. System Architecture Design - ?
@@ -63,10 +63,50 @@ Ensure IE Bank is accessible and functions seamlessly on various devices and pla
 a. Systemic maintenance and support - describe maintenance and support requirements.
 
 ## Software Modelling
-a. Use Case and Sequential Model
-b. Class Model
-The software system employs an Object-Relational Mapping (ORM) approach, utilizing the SQLAlchemy library in Python. One of the key entities within the system is the 'Account' class. The 'Account' class is central to the system's functionality, representing user accounts and financial data. It includes attributes such as 'name,' 'account_number,' 'balance,' 'currency,' 'country,' 'status,' and 'created_at.' These attributes are crucial for managing and tracking user account information within the application.
-c. Database Modelling
+### Use Case and Sequential Model
+
+### Class Model
+The software system employs an Object-Relational Mapping (ORM) approach, utilizing the SQLAlchemy library in Python. One of the key entities within the system is the 'Account' class. The 'Account' class is central to the system's functionality, representing user accounts and financial data. It includes attributes such as 'name,' 'account_number,' 'balance,' 'currency,' 'country,' 'status,' and 'created_at.' Of the mentioned attributes, 'name','currency' and 'country' would be entered by the user, while the others would be taken care of the system. The account number is produced by the system, the default balance is 0, and the 'created_at' records the date and time that the user created the account. These attributes are crucial for managing and tracking user account information within the application.
+
+### Database Modelling
+The database for IE Bank will consist of tables to store relevant user and account data. Below is an outline of the primary entity and its attributes:
+
+### Account Table
+
+- **Description**: Stores user account information.
+- **Attributes**:
+    - `account_id` (Primary Key): Unique identifier for the account.
+    - `user_id` (Foreign Key): Reference to the user associated with the account.
+    - `name`: User's name.
+    - `balance`: Current account balance.
+    - `currency`: User's selected currency (euros or dollars).
+    - `country`: User's country.
+    - `status`: Account status (active, closed, etc.).
+    - `created_at`: Timestamp indicating when the account was created.
+
+### User Table
+
+- **Description**: Stores user details.
+- **Attributes**:
+    - `user_id` (Primary Key): Unique identifier for the user.
+    - `username`: User's username for authentication.
+    - `password`: User's hashed password for authentication.
+    - `email`: User's email address.
+    - `created_at`: Timestamp indicating when the user account was created.
+
+### Relationship
+
+- The `Account` table has a foreign key relationship with the `User` table via the `user_id` attribute.
+
+### Data Access
+
+- Data access and queries will be managed using SQL within the application code, connecting to the specified database management system.
+
+### Data Security
+
+- The database will implement user authentication and authorization to ensure data security.
+
+
 ## Software Quality Assurance(SQA) requirements
 ### Testing:
 The unit tests for the IE Bank application focus on testing individual components or functions in isolation. They verify the correctness of specific code units, helping to catch bugs early and ensure code quality.
