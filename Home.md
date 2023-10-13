@@ -63,16 +63,12 @@ Ensure IE Bank is accessible and functions seamlessly on various devices and pla
 a. Systemic maintenance and support - describe maintenance and support requirements.
 
 ## Software Modelling
-### Use Case and Sequential Model
-
 ### Class Model
 The software system employs an Object-Relational Mapping (ORM) approach, utilizing the SQLAlchemy library in Python. One of the key entities within the system is the 'Account' class. The 'Account' class is central to the system's functionality, representing user accounts and financial data. It includes attributes such as 'name,' 'account_number,' 'balance,' 'currency,' 'country,' 'status,' and 'created_at.' Of the mentioned attributes, 'name','currency' and 'country' would be entered by the user, while the others would be taken care of the system. The account number is produced by the system, the default balance is 0, and the 'created_at' records the date and time that the user created the account. These attributes are crucial for managing and tracking user account information within the application.
 
 ### Database Modelling
 The database for IE Bank will consist of tables to store relevant user and account data. Below is an outline of the primary entity and its attributes:
-
 ### Account Table
-
 - **Description**: Stores user account information.
 - **Attributes**:
     - `account_id` (Primary Key): Unique identifier for the account.
@@ -83,9 +79,7 @@ The database for IE Bank will consist of tables to store relevant user and accou
     - `country`: User's country.
     - `status`: Account status (active, closed, etc.).
     - `created_at`: Timestamp indicating when the account was created.
-
 ### User Table
-
 - **Description**: Stores user details.
 - **Attributes**:
     - `user_id` (Primary Key): Unique identifier for the user.
@@ -93,18 +87,12 @@ The database for IE Bank will consist of tables to store relevant user and accou
     - `password`: User's hashed password for authentication.
     - `email`: User's email address.
     - `created_at`: Timestamp indicating when the user account was created.
-
 ### Relationship
-
 - The `Account` table has a foreign key relationship with the `User` table via the `user_id` attribute.
-
 ### Data Access
-
 - Data access and queries will be managed using SQL within the application code, connecting to the specified database management system.
+### Use Case and Sequential Model
 
-### Data Security
-
-- The database will implement user authentication and authorization to ensure data security.
 
 
 ## Software Quality Assurance(SQA) requirements
