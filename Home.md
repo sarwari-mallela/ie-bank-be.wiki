@@ -306,10 +306,48 @@ The database for IE Bank will consist of tables to store relevant user and accou
 - Data access and queries will be managed using SQL within the application code, connecting to the specified database management system.
 
 ## Software Quality Assurance(SQA) requirements
-### Testing:
-The unit tests for the IE Bank application focus on testing individual components or functions in isolation. They verify the correctness of specific code units, helping to catch bugs early and ensure code quality.
+### Test Plan
+In the process of developing and deploying the IE Bank application, a comprehensive set of tests has been designed to ensure its functionality, reliability, and security. The test plan is divided into two key categories: Unit Tests and Functional Tests.
+#### Unit Tests
+**Create Account : **
+The primary objective of this unit test is to verify the correct creation of an account in the IE Bank application. It evaluates the following aspects:
+- Name, Currency, and Country: Ensures that user-provided data for the account creation process is correctly saved in the system.
+- Account Number: Verifies the generation of a unique account number.
+- Balance: Confirms that the default account balance is set to 0.0.
+- Status: Validates that the account is initially set as "Active."
+#### Functional Tests
+**Get Accounts : **
+This functional test is designed to validate the functionality of retrieving accounts from the IE Bank application. It evaluates the following:
+- Flask Application: Checks that the Flask application is capable of serving the '/accounts' page.
+- Response: Ensures that the response returned by the application is valid and successful (HTTP status code 200).
 
-The functional tests for the IE Bank application ensure its proper functionality and adherence to requirements. These tests cover a range of scenarios, including account creation, retrieval, and updating, as well as handling non-existent accounts and incorrect routes. They are executed automatically to maintain the application's reliability and performance.
+**Dummy Wrong Path : **
+The Dummy Wrong Path test examines the IE Bank application's response to a non-existent page request ('/wrong_path'). It verifies the following:
+- Flask Application: Evaluates the Flask application's handling of invalid paths.
+- Response: Confirms that the application responds with an HTTP status code 404 (Not Found).
+
+**Create Account : **
+This test focuses on the functionality of creating new user accounts in the IE Bank application. It evaluates the following:
+- Flask Application: Validates that the application correctly processes account creation requests.
+- Response: Ensures that the response to the account creation request is valid and successful (HTTP status code 200).
+
+**Get Account : **
+The Get Account functional test checks the application's ability to retrieve a specific account page. It examines the following:
+- Flask Application: Confirms that the Flask application can successfully serve a single account page.
+- Response: Ensures that the response returned by the application is valid and successful (HTTP status code 200).
+
+**Update Account : **
+This functional test is designed to verify the application's ability to update account information. It evaluates the following:
+- Flask Application: Validates that the application correctly processes account update requests.
+- Response: Ensures that the response to the account update request is valid and successful (HTTP status code 200).
+
+**Delete Account : **
+The Delete Account functional test examines the application's handling of account deletion requests. It evaluates the following:
+- Flask Application: Validates that the application correctly processes account deletion requests.
+- Response: Ensures that the response to the account deletion request is valid and successful (HTTP status code 200).
+
+These tests collectively aim to validate the core functionalities of the IE Bank application, ensuring that it operates efficiently, provides a seamless user experience, and maintains data integrity and security.
+
      
 
 
