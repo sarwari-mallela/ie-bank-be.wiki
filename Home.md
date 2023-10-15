@@ -155,13 +155,23 @@ The project leverages various environments for development, testing, and user te
  
 ## Functional Requirements
 ### User Account Creation
-- The system must allow users to create accounts by providing their name, selecting their preferred currency (euros or dollars), and country.
+- **Description:** The system must allow users to create accounts by providing their name, selecting their preferred currency (euros or dollars), and country. This functionality is vital to enable new users to join IE Bank's ecosystem and enjoy its services.
+- **Preconditions:** The user is not logged in.
+- **Postconditions:** Upon successful account creation, the user possesses a new bank account with the specified details.
 ### Currency Selection
-- Users should have the option to choose between euros and dollars as their primary currency during the account creation process.
+- **Description:** Users should have the option to choose between euros and dollars as their primary currency during the account creation process. This flexibility in currency selection caters to the diverse financial preferences of users from different regions.
+- **Preconditions:** The user is in the account creation process.
+- **Postconditions:** The user's selected currency is saved and associated with their account.
 ### Country Selection
-- Users should be able to choose the country they're from.
+- **Description:** Users should be able to choose the country they're from. This feature facilitates personalization and ensures that user accounts accurately reflect their geographic location, which can be essential for various banking services.
+- **Preconditions:** The user is in the account creation process.
+- **Postconditions:** The user's selected country is saved and linked to their account.
 ### Account Deletion
-- The software must enable users to easily delete their accounts, ensuring a user-friendly process.
+- **Description:** The software must enable users to easily delete their accounts, ensuring a user-friendly process. This feature empowers users to maintain control over their accounts and privacy, allowing them to exit the platform when desired.
+- **Preconditions:** The user is in the accounts page.
+- **Postconditions:** Initiating the account deletion process marks the user's account for deletion, which can subsequently be confirmed or reversed.
+
+These functional requirements capture the essential functionalities of the IE Bank application related to account creation, currency and country selection, and account deletion. They are crucial in ensuring a seamless and user-friendly experience for IE Bank users.
 
 ## Interface Requirements
 ### User-Friendly Account Creation
