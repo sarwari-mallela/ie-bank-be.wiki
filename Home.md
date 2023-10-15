@@ -96,12 +96,14 @@ Our system is composed of three primary components:
 - Azure App Service: Hosts the frontend application, using the free tier for development and a basic tier for UAT.
 - Continuous Integration/Continuous Deployment (CI/CD): GitHub Actions automate deployment to Azure App Service.
 - API Interaction: The frontend communicates with the backend API for data retrieval and interaction.
+
 **Backend Application**:
 - Python 3.11.5: The programming language for the backend.
 - Flask 2.2.2: Powers the RESTful API endpoints.
 - Azure App Service: Hosts the backend API on the free tier for development and a basic tier for UAT.
 - Azure PostgreSQL: Stores and manages data with Flask-SQLAlchemy.
 - Environment Variables: Secrets and configuration parameters stored securely in GitHub Secrets and used for database connections.
+
 **Infrastructure**:
 - Azure Resource Manager (ARM) Templates (Bicep): Define and deploy infrastructure.
 - Azure Resources: Provisioned resources, including Azure App Service, Azure PostgreSQL, and Application Insights.
@@ -165,7 +167,6 @@ The project leverages various environments for development, testing, and user te
 - Ensure IE Bank is accessible and functions seamlessly on various devices and platforms.
 
 ## Non-functional Requirements
-## Non-functional Requirements
 ### Systemic Maintenance and Support
 
 Scalability
@@ -196,7 +197,17 @@ The comprehensive set of non-functional requirements ensures that the applicatio
 
 ## Software Modelling
 ### Class Model
-The software system employs an Object-Relational Mapping (ORM) approach, utilizing the SQLAlchemy library in Python. One of the key entities within the system is the 'Account' class. The 'Account' class is central to the system's functionality, representing user accounts and financial data. It includes attributes such as 'name,' 'account_number,' 'balance,' 'currency,' 'country,' 'status,' and 'created_at.' Of the mentioned attributes, 'name','currency' and 'country' would be entered by the user, while the others would be taken care of the system. The account number is produced by the system, the default balance is 0, and the 'created_at' records the date and time that the user created the account. These attributes are crucial for managing and tracking user account information within the application.
+The software system employs an Object-Relational Mapping (ORM) approach, utilizing the SQLAlchemy library in Python. One of the key entities within the system is the 'Account' class.
+#### Account Class Attributes:
+The 'Account' class is central to the system's functionality, representing user accounts and financial data. It includes the following attributes:
+- **name:** User-provided name.
+- **account_number:** System-generated account number.
+- **balance:** Default balance (initially 0).
+- **currency:** User-selectable currency.
+- **country:** User-selectable country.
+- **status:** Account status managed by the system.
+- **created_at:** Date and time of account creation.
+These attributes play a crucial role in managing and tracking user account information within the application.
 
 ### Database Modelling
 The database for IE Bank will consist of tables to store relevant user and account data. Below is an outline of the primary entity and its attributes:
@@ -224,8 +235,6 @@ The database for IE Bank will consist of tables to store relevant user and accou
 ### Data Access
 - Data access and queries will be managed using SQL within the application code, connecting to the specified database management system.
 ### Use Case and Sequential Model
-
-
 
 ## Software Quality Assurance(SQA) requirements
 ### Testing:
