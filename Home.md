@@ -155,15 +155,14 @@ The project leverages various environments for development, testing, and user te
 - Users should be able to choose the country they're from.
 ### Account Deletion
 - The software must enable users to easily delete their accounts, ensuring a user-friendly process.
-
-## Interface Requirements
-### User-Friendly Account Creation
+### Interface Requirements
+#### User-Friendly Account Creation
 - Intuitive interface for quick and hassle-free account setup, including name input, currency selection (euros or dollars), and country input.
-### Editing the Account
+#### Editing the Account
 - Users should be able to edit the name of the account at any point.
-### Account Deletion
+#### Account Deletion
 - A straightforward interface for users to easily delete their accounts when needed.
-### Cross-Platform Compatibility
+#### Cross-Platform Compatibility
 - Ensure IE Bank is accessible and functions seamlessly on various devices and platforms.
 
 ## Non-functional Requirements
