@@ -2,8 +2,7 @@ Software Requirements Specification Document
 # IE Bank - Simplifying Banking
 ## Introduction
 **Purpose**
-
-IE Bank is a user-friendly banking application designed to simplify the account creation and management process, catering to a global audience.
+- IE Bank is a user-friendly banking application designed to simplify the account creation and management process, catering to a global audience.
 
 **Features and Capabilities**
 
