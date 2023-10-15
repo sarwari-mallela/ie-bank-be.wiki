@@ -195,7 +195,64 @@ Systemic Maintenance and Support
 
 The comprehensive set of non-functional requirements ensures that the application is not only scalable and reliable but also well-supported in terms of maintenance and user support. 
 
-## Software Modelling
+## Software Modeling
+### Use Case and Sequential Model
+#### Use Case Model
+The Use Case Model outlines the various interactions between users and the IE Bank application. It illustrates the functional requirements of the system in terms of user actions and system responses. Below are some key use cases:
+- **Use Case 1: User Account Creation**
+  - **Actor**: User
+  - **Description**: Allows users to create a new bank account.
+  - **Preconditions**: User is not logged in.
+  - **Postconditions**: User has a new bank account.
+  Sub use cases for the first use case are:
+  - **Sub Use Case 1: Currency Selection**
+    - **Actor**: User
+    - **Description**: Enables users to select their preferred currency during the account creation process.
+    - **Preconditions**: User is in the account creation process.
+    - **Postconditions**: User's selected currency is saved.
+  - **Sub Use Case 2: Country Selection**
+    - **Actor**: User
+    - **Description**: Allows users to choose their country during account creation.
+    - **Preconditions**: User is in the account creation process.
+    - **Postconditions**: User's selected country is saved.
+- **Use Case 4: Account Deletion**
+  - **Actor**: User
+  - **Description**: Permits users to initiate the account deletion process.
+  - **Preconditions**: User is logged in.
+  - **Postconditions**: User's account is marked for deletion.
+- **Use Case 5: Editing Account Information**
+  - **Actor**: User
+  - **Description**: Enables users to edit their account name.
+  - **Preconditions**: User is logged in.
+  - **Postconditions**: User's account information is updated.
+#### Sequential Model
+##### Sequential Model for User Account Creation
+1. User navigates to the IE Bank website.
+2. User clicks on the "Create Account" button.
+3. The system presents a registration form with fields for the user's name, currency selection, and country selection.
+4. User enters their name, selects their preferred currency (euros or dollars), and chooses their country.
+5. User submits the registration form.
+6. The system validates the provided information and creates a new user account.
+7. The system sends a confirmation message to the user.
+8. User receives a notification that their account is successfully created.
+##### Sequential Model for Account Deletion
+1. User logs in to the IE Bank website.
+2. User navigates to their account.
+3. User selects the option to delete their account.
+4. The system marks the user's account for deletion.
+5. The system sends a confirmation message to the user.
+6. User receives a notification that their account is marked for deletion.
+##### Sequential Model for Editing Account Information (Name)
+1. User logs in to the IE Bank website.
+2. User navigates to their account.
+3. User selects the option to edit their account information.
+4. The system presents a form with a field for changing the account name.
+5. User enters the new account name.
+6. User submits the form.
+7. The system validates the provided information and updates the account name.
+8. The system sends a confirmation message to the user.
+9. User receives a notification that their account information has been updated.
+
 ### Class Model
 The software system employs an Object-Relational Mapping (ORM) approach, utilizing the SQLAlchemy library in Python. One of the key entities within the system is the 'Account' class.
 #### Account Class Attributes:
@@ -208,6 +265,12 @@ The 'Account' class is central to the system's functionality, representing user 
 - **status:** Account status managed by the system.
 - **created_at:** Date and time of account creation.
 These attributes play a crucial role in managing and tracking user account information within the application.
+#### Methods
+- `get_accounts()`: Retrieves a list of all accounts 
+- `get_account(id)`: Retrieves a specific account by ID.
+- `update_account(id)`: Updates user's name.
+- `delete_account(id)`: Deletes a specfic account by ID.
+This class model represents the core entity for managing user account information within the application.
 
 ### Database Modelling
 The database for IE Bank will consist of tables to store relevant user and account data. Below is an outline of the primary entity and its attributes:
@@ -234,7 +297,6 @@ The database for IE Bank will consist of tables to store relevant user and accou
 - The `Account` table has a foreign key relationship with the `User` table via the `user_id` attribute.
 ### Data Access
 - Data access and queries will be managed using SQL within the application code, connecting to the specified database management system.
-### Use Case and Sequential Model
 
 ## Software Quality Assurance(SQA) requirements
 ### Testing:
