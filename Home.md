@@ -155,7 +155,8 @@ The project leverages various environments for development, testing, and user te
 - Users should be able to choose the country they're from.
 ### Account Deletion
 - The software must enable users to easily delete their accounts, ensuring a user-friendly process.
-### Interface Requirements
+
+## Interface Requirements
 ### User-Friendly Account Creation
 - Intuitive interface for quick and hassle-free account setup, including name input, currency selection (euros or dollars), and country input.
 ### Editing the Account
