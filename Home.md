@@ -98,20 +98,20 @@ Our system is composed of three primary components:
    - Deploys Azure resources, such as Azure App Service, Azure PostgreSQL, and Application Insights.
    - Manages development and UAT environments.
 #### Key Components
-**Frontend Application**:
+1. **Frontend Application**:
 - Vue.js: The frontend framework for building user interfaces.
 - Azure App Service: Hosts the frontend application, using the free tier for development and a basic tier for UAT.
 - Continuous Integration/Continuous Deployment (CI/CD): GitHub Actions automate deployment to Azure App Service.
 - API Interaction: The frontend communicates with the backend API for data retrieval and interaction.
 
-**Backend Application**:
+2. **Backend Application**:
 - Python 3.11.5: The programming language for the backend.
 - Flask 2.2.2: Powers the RESTful API endpoints.
 - Azure App Service: Hosts the backend API on the free tier for development and a basic tier for UAT.
 - Azure PostgreSQL: Stores and manages data with Flask-SQLAlchemy.
 - Environment Variables: Secrets and configuration parameters stored securely in GitHub Secrets and used for database connections.
 
-**Infrastructure**:
+3. **Infrastructure**:
 - Azure Resource Manager (ARM) Templates (Bicep): Define and deploy infrastructure.
 - Azure Resources: Provisioned resources, including Azure App Service, Azure PostgreSQL, and Application Insights.
 - GitHub Secrets: Safely manage sensitive data and authentication credentials.
@@ -309,39 +309,39 @@ The database for IE Bank will consist of tables to store relevant user and accou
 ### Test Plan
 In the process of developing and deploying the IE Bank application, a comprehensive set of tests has been designed to ensure its functionality, reliability, and security. The test plan is divided into two key categories: Unit Tests and Functional Tests.
 #### Unit Tests
-**Create Account : **
+**Create Account :**
 The primary objective of this unit test is to verify the correct creation of an account in the IE Bank application. It evaluates the following aspects:
 - Name, Currency, and Country: Ensures that user-provided data for the account creation process is correctly saved in the system.
 - Account Number: Verifies the generation of a unique account number.
 - Balance: Confirms that the default account balance is set to 0.0.
 - Status: Validates that the account is initially set as "Active."
 #### Functional Tests
-**Get Accounts : **
+**Get Accounts :**
 This functional test is designed to validate the functionality of retrieving accounts from the IE Bank application. It evaluates the following:
 - Flask Application: Checks that the Flask application is capable of serving the '/accounts' page.
 - Response: Ensures that the response returned by the application is valid and successful (HTTP status code 200).
 
-**Dummy Wrong Path : **
+**Dummy Wrong Path :**
 The Dummy Wrong Path test examines the IE Bank application's response to a non-existent page request ('/wrong_path'). It verifies the following:
 - Flask Application: Evaluates the Flask application's handling of invalid paths.
 - Response: Confirms that the application responds with an HTTP status code 404 (Not Found).
 
-**Create Account : **
+**Create Account :**
 This test focuses on the functionality of creating new user accounts in the IE Bank application. It evaluates the following:
 - Flask Application: Validates that the application correctly processes account creation requests.
 - Response: Ensures that the response to the account creation request is valid and successful (HTTP status code 200).
 
-**Get Account : **
+**Get Account :**
 The Get Account functional test checks the application's ability to retrieve a specific account page. It examines the following:
 - Flask Application: Confirms that the Flask application can successfully serve a single account page.
 - Response: Ensures that the response returned by the application is valid and successful (HTTP status code 200).
 
-**Update Account : **
+**Update Account :**
 This functional test is designed to verify the application's ability to update account information. It evaluates the following:
 - Flask Application: Validates that the application correctly processes account update requests.
 - Response: Ensures that the response to the account update request is valid and successful (HTTP status code 200).
 
-**Delete Account : **
+**Delete Account :**
 The Delete Account functional test examines the application's handling of account deletion requests. It evaluates the following:
 - Flask Application: Validates that the application correctly processes account deletion requests.
 - Response: Ensures that the response to the account deletion request is valid and successful (HTTP status code 200).
