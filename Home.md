@@ -1,27 +1,26 @@
 Software Requirements Specification Document
 # IE Bank - Simplifying Banking
-
 ## Introduction
-### Purpose
+**Purpose**
 IE Bank is a user-friendly banking application designed to simplify the account creation and management process, catering to a global audience.
-### Features and Capabilities
-#### Easy Account Setup
+**Features and Capabilities**
+**Easy Account Setup**
 - Users can swiftly create bank accounts by providing their name and selecting their preferred currency (euros or dollars) and country.
-#### Currency and Country Flexibility
+**Currency and Country Flexibility**
 - IE Bank offers currency choice to accommodate users from different regions.
-#### Account Deletion
+**Account Deletion**
 - Users have the option to easily delete their accounts, enhancing transparency and user control.
-#### Account Editing
+**Account Editing**
 - Users can easily edit the name of the account at any point in time.
 
 ## Objectives
-### Accessibility
+**Accessibility**
 - Make banking services accessible to a wide demographic, including newcomers to banking.
-### Efficiency
+**Efficiency**
 - Streamline account creation for a hassle-free experience.
-### Choice
+**Choice**
 - Allow users to select their preferred currency and country.
-### Transparency
+**Transparency**
 - Enable account deletion for user empowerment.
 
 ## Constraints
