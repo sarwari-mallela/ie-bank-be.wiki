@@ -233,7 +233,7 @@ The Use Case Model outlines the various interactions between users and the IE Ba
   - **Preconditions**: User is logged in.
   - **Postconditions**: User's account information is updated.
 #### Sequential Model
-**Sequential Model for User Account Creation**
+- **Sequential Model for User Account Creation**
 1. User navigates to the IE Bank website.
 2. User clicks on the "Create Account" button.
 3. The system presents a registration form with fields for the user's name, currency selection, and country selection.
@@ -242,14 +242,14 @@ The Use Case Model outlines the various interactions between users and the IE Ba
 6. The system validates the provided information and creates a new user account.
 7. The system sends a confirmation message to the user.
 8. User receives a notification that their account is successfully created.
-**Sequential Model for Account Deletion**
+- **Sequential Model for Account Deletion**
 1. User logs in to the IE Bank website.
 2. User navigates to their account.
 3. User selects the option to delete their account.
 4. The system marks the user's account for deletion.
 5. The system sends a confirmation message to the user.
 6. User receives a notification that their account is marked for deletion.
-**Sequential Model for Editing Account Information (Name)**
+- **Sequential Model for Editing Account Information (Name)**
 1. User logs in to the IE Bank website.
 2. User navigates to their account.
 3. User selects the option to edit their account information.
